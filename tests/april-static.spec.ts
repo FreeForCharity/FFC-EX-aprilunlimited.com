@@ -30,3 +30,27 @@ test('Subscribe opens an email and posts nothing', async ({ page }) => {
   await expect(page.locator('#et_pb_signup_email')).toBeVisible()
   expect(posts).toEqual([])
 })
+
+test('Subscribe outlines an empty or mistyped address', async ({ page }) => {
+  await page.goto('/')
+  const field = page.locator('#et_pb_signup_email')
+  const button = page.locator('.et_pb_newsletter_button')
+  await button.click()
+  await expect(field).toHaveCSS('border-top-color', 'rgb(255, 0, 0)')
+  await field.fill('someone')
+  await button.click()
+  await expect(field).toHaveClass(/et_pb_signup_error/)
+  await field.fill('someone@example.org')
+  await button.click()
+  await expect(field).not.toHaveClass(/et_pb_signup_error/)
+})
+
+test('RSS icon opens the feed', async ({ page, request }) => {
+  await page.goto('/')
+  const href = await page
+    .locator('.et-social-rss a')
+    .evaluate((link: HTMLAnchorElement) => link.href)
+  const feed = await request.get(href)
+  expect(feed.ok()).toBe(true)
+  expect(await feed.text()).toContain('<title>April Unlimited</title>')
+})

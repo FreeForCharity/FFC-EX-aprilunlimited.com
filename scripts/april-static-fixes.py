@@ -72,8 +72,8 @@ sub(
     '',
 )
 
-# the feed is gone; its icon now matches its three placeholder neighbours
-sub(r'<a href="[^"]*index\.php/feed/" class="icon">', '<a href="#" class="icon">')
+# the RSS icon opens a static feed (public/feed.xml)
+sub(r'<a href="[^"]*index\.php/feed/" class="icon">', '<a href="./feed.xml" class="icon">')
 
 # newsletter and search: same look, no server
 sub(r'\t*<input type="hidden"[^>]*name="et_pb_signup_[a-z_]+" />\n?', '', 5)
