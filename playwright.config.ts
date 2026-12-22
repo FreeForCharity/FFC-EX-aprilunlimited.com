@@ -50,6 +50,7 @@ function findChromiumExecutable(): string | undefined {
 export default defineConfig({
   testDir: './tests',
   testMatch: [
+    'clone-smoke.spec.ts',
     'footer-only.spec.ts',
     'social-links.spec.ts',
     'copyright.spec.ts',
@@ -91,7 +92,12 @@ export default defineConfig({
     },
     {
       name: 'mobile-chrome',
-      testMatch: ['footer-only.spec.ts', 'copyright.spec.ts', 'policy-pages.spec.ts'],
+      testMatch: [
+        'clone-smoke.spec.ts',
+        'footer-only.spec.ts',
+        'copyright.spec.ts',
+        'policy-pages.spec.ts',
+      ],
       use: {
         ...devices['Pixel 5'],
         launchOptions: {

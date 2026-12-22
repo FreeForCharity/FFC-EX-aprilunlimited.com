@@ -30,7 +30,6 @@ const allPages = [
   { path: 'privacy-policy', name: 'Privacy Policy' },
   { path: 'cookie-policy', name: 'Cookie Policy' },
   { path: 'terms-of-service', name: 'Terms of Service' },
-  { path: 'donation-policy', name: 'Donation Policy' },
   { path: 'security-acknowledgements', name: 'Security Acknowledgements' },
   { path: 'vulnerability-disclosure-policy', name: 'Vulnerability Disclosure Policy' },
 ]
@@ -41,9 +40,6 @@ const allPages = [
  * "/privacy-policy" and "/privacy-policy/" (local dev with trailingSlash).
  */
 const footerPolicyLinks = [
-  // The site's ONE donation policy (the separate FFC donation policy was
-  // retired from the footer standard).
-  { name: `${testConfig.site.name} Donation Policy`, pathSuffix: '/donation-policy' },
   { name: `${testConfig.site.name} Privacy Policy`, pathSuffix: '/privacy-policy' },
   { name: `${testConfig.site.name} Cookie Policy`, pathSuffix: '/cookie-policy' },
   { name: `${testConfig.site.name} Terms of Service`, pathSuffix: '/terms-of-service' },
