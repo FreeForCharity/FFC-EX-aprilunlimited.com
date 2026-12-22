@@ -202,7 +202,7 @@ export const siteConfig: SiteConfig = {
   volunteerUrl: '',
   description: 'Learn yoga with a dedicated and certified instructor at April Unlimited.',
   shortDescription: 'Learn yoga with a dedicated and certified instructor at April Unlimited.',
-  url: 'https://freeforcharity.github.io',
+  url: 'https://aprilunlimited.com',
   twitterHandle: '',
   contactEmail: 'info@aprilunlimited.com',
   keywords: ['April Unlimited', 'yoga'],
