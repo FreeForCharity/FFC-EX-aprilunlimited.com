@@ -63,7 +63,7 @@ for (const path of ['/', '/privacy-policy/']) {
       'href',
       /^https:\/\/freeforcharity\.org\/?$/
     )
-    await expect(footer.getByRole('link', { name: 'How to edit this site' })).toHaveAttribute(
+    await expect(footer.getByRole('link', { name: 'Manage this site' })).toHaveAttribute(
       'href',
       'https://github.com/FreeForCharity/FFC-EX-aprilunlimited.com#manage-this-site'
     )
