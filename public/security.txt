@@ -21,7 +21,7 @@
 Contact: mailto:info@aprilunlimited.com
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://freeforcharity.github.io/FFC-EX-aprilunlimited.com/.well-known/security.txt
-Canonical: https://freeforcharity.github.io/FFC-EX-aprilunlimited.com/security.txt
-Policy: https://freeforcharity.github.io/FFC-EX-aprilunlimited.com/vulnerability-disclosure-policy
-Acknowledgments: https://freeforcharity.github.io/FFC-EX-aprilunlimited.com/security-acknowledgements
+Canonical: https://aprilunlimited.com/.well-known/security.txt
+Canonical: https://aprilunlimited.com/security.txt
+Policy: https://aprilunlimited.com/vulnerability-disclosure-policy
+Acknowledgments: https://aprilunlimited.com/security-acknowledgements

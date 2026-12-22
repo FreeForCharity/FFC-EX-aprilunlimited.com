@@ -14,6 +14,7 @@ import {
 import { siteMetadata } from '@/lib/siteMetadata'
 import { assetPath } from '@/lib/assetPath'
 import { CONSENT_MODE_BOOTSTRAP } from '@/lib/consent-mode'
+import { MANAGE_THIS_SITE_TEXT, manageThisSiteHref } from '@/lib/manage-this-site'
 
 export const metadata = siteMetadata
 
@@ -37,6 +38,7 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode
 }>) {
+  const manageHref = manageThisSiteHref()
   return (
     <html lang="en">
       <head>
@@ -110,6 +112,14 @@ export default function RootLayout({
           <a href={siteConfig.supportedBy.url} className="underline">
             {siteConfig.supportedBy.name}
           </a>
+          {manageHref && (
+            <>
+              {' | '}
+              <a href={manageHref} rel="noopener" className="underline">
+                {MANAGE_THIS_SITE_TEXT}
+              </a>
+            </>
+          )}
         </footer>
         {/* <PopupsRootClient /> */}
         {/* </PopupProvider> */}
