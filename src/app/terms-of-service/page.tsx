@@ -23,10 +23,6 @@ export default function TermsOfService() {
           <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
             {siteConfig.name} Terms of Service
           </h1>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">&nbsp;</p>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">&nbsp;</p>
-
-          {/* Empty spacing removed — use margin if needed */}
 
           {/* Introduction */}
           <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
@@ -50,15 +46,6 @@ export default function TermsOfService() {
               {siteConfig.supportedBy.name}
             </a>
             . {siteConfig.name} is responsible for this site&apos;s content and for these Terms.
-          </p>
-
-          {/* Eligibility */}
-          <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
-            Eligibility
-          </h1>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            Our Services are available only to individuals who are at least 18 years old. By using
-            our Services, you represent and warrant that you are at least 18 years of age.
           </p>
 
           {/* Use of Services */}
