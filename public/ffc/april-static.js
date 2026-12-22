@@ -25,12 +25,16 @@
       var input = form.querySelector('input[type="search"]')
       var words = input.value.trim()
       if (!words) return
+      // Empty the box first: the browser's search would match the word in it.
+      input.value = ''
       input.blur()
       window.getSelection().removeAllRanges()
       if (!window.find || !window.find(words, false, false, true)) {
-        input.value = ''
         input.placeholder = 'Not found on this page'
+        return
       }
+      var close = document.querySelector('.et_close_search_field')
+      if (close) close.click()
     })
   }
 })()
