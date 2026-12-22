@@ -7,7 +7,6 @@ const PAGES: string[] = [
   '/privacy-policy/',
   '/cookie-policy/',
   '/terms-of-service/',
-  '/donation-policy/',
   '/vulnerability-disclosure-policy/',
   '/security-acknowledgements/',
 ]

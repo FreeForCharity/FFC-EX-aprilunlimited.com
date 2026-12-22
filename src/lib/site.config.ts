@@ -204,7 +204,7 @@ export const siteConfig: SiteConfig = {
   shortDescription: 'Learn yoga with a dedicated and certified instructor at April Unlimited.',
   url: 'https://freeforcharity.github.io',
   twitterHandle: '',
-  contactEmail: '',
+  contactEmail: 'info@aprilunlimited.com',
   keywords: ['April Unlimited', 'yoga'],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
@@ -223,7 +223,6 @@ export const siteConfig: SiteConfig = {
   // charities by default. Set it only for a genuine "a project of"
   // fiscal-sponsorship relationship.
   pending: [
-    'email',
     'phone',
     'address',
     'ein',

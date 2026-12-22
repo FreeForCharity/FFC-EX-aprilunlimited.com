@@ -6,7 +6,6 @@ import CookiePolicyPage from '../../src/app/cookie-policy/page'
 import TermsPage from '../../src/app/terms-of-service/page'
 import VulnDisclosurePage from '../../src/app/vulnerability-disclosure-policy/page'
 import SecurityAckPage from '../../src/app/security-acknowledgements/page'
-import DonationPolicyPage from '../../src/app/donation-policy/page'
 import { PENDING_TEXT, isPending, siteConfig } from '../../src/lib/site.config'
 
 /**
@@ -34,7 +33,6 @@ const charityOwnedPolicies = [
   { name: 'Terms of Service', Component: TermsPage },
   { name: 'Vulnerability Disclosure Policy', Component: VulnDisclosurePage },
   { name: 'Security Acknowledgements', Component: SecurityAckPage },
-  { name: 'Donation Policy', Component: DonationPolicyPage },
 ]
 
 /** True when this site IS the supporting organization (i.e. the template itself). */
@@ -200,12 +198,12 @@ describe('the supporting-organization disclosure', () => {
     const text = container.textContent ?? ''
 
     if (isSupporterSite) {
-      expect(text).not.toContain('participates in the free website program run by')
+      expect(text).not.toContain('This website is built and hosted by')
       return
     }
 
     expect(text).toContain(siteConfig.supportedBy.name)
-    expect(text).toContain('participates in the free website program run by')
+    expect(text).toContain('This website is built and hosted by')
     // The three things the disclosure has to answer.
     expect(text).toMatch(/responsible for/i)
     expect(text).toMatch(/cannot delete an individual entry/i)

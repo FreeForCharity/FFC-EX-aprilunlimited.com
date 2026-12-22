@@ -1,6 +1,4 @@
 import './globals.css'
-import Footer from './../components/footer'
-import CookieConsent from './../components/cookie-consent'
 import GoogleTagManager from './../components/google-tag-manager'
 import { siteConfig } from '@/lib/site.config'
 import {
@@ -104,8 +102,15 @@ export default function RootLayout({
         </a>
         {/* <PopupProvider> */}
         {children}
-        <Footer />
-        <CookieConsent />
+        {/* Only the 404 page shows this layout: scripts/ffc-wrap-policy-pages.mjs
+            puts the policy pages into the cloned site's own header and footer.
+            The template footer's charity links do not fit a yoga business. */}
+        <footer className="py-6 text-center text-[14px] text-[#666]">
+          Site built &amp; hosted by{' '}
+          <a href={siteConfig.supportedBy.url} className="underline">
+            {siteConfig.supportedBy.name}
+          </a>
+        </footer>
         {/* <PopupsRootClient /> */}
         {/* </PopupProvider> */}
       </body>

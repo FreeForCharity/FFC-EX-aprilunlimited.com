@@ -254,14 +254,12 @@ async function smoke() {
     )
   }
 
-  // 2. Footer policy routes: the six pages of the FFC footer standard, with ONE
-  // donation policy (the retired /free-for-charity-donation-policy is not
-  // required, so a site that still serves it during the rollout passes too).
+  // 2. Footer policy routes: the FFC footer standard without its donation
+  // policy, because April Unlimited is a yoga business that takes no donations.
   const policyRoutes = [
     ['/privacy-policy', /Privacy Policy/i],
     ['/cookie-policy', /Cookie Policy/i],
     ['/terms-of-service', /Terms of Service/i],
-    ['/donation-policy', /Donation Policy/i],
     ['/security-acknowledgements', /Security Acknowledgements/i],
     ['/vulnerability-disclosure-policy', /Vulnerability Disclosure Policy/i],
   ]
