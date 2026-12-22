@@ -8,7 +8,11 @@
     event.preventDefault()
     event.stopImmediatePropagation()
     var address = field ? field.value.trim() : ''
-    var body = 'Please add ' + (address || 'me') + ' to the newsletter.'
+    // Same red outline as the theme shows for an empty or mistyped address.
+    var valid = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(address)
+    if (field) field.classList.toggle('et_pb_signup_error', !valid)
+    if (!valid) return
+    var body = 'Please add ' + address + ' to the newsletter.'
     window.location.href =
       'mailto:info@aprilunlimited.com?subject=Newsletter&body=' + encodeURIComponent(body)
   }
