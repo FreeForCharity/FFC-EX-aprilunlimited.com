@@ -3,7 +3,9 @@ import { test, expect } from '@playwright/test'
 // The two features WordPress used to answer (public/ffc/april-static.js).
 test('header search finds a word on the page', async ({ page }) => {
   await page.goto('/')
-  await page.locator('#et_search_icon').click()
+  // The icon is drawn by CSS on an empty span, so press where it shows.
+  const icon = await page.locator('#et_top_search').boundingBox()
+  await page.mouse.click(icon!.x + icon!.width / 2, 40)
   const box = page.locator('.et-search-field')
   await box.fill('Peloton-that-is-not-here')
   await box.press('Enter')
