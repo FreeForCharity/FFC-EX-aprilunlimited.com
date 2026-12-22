@@ -111,7 +111,6 @@ sub(
 # Charity hosts it rather than supports it.
 sub(r'<a href="\./donation-policy/"[^>]*>Donation Policy</a>', '')
 sub(r'Supported by (?=<a href="https://freeforcharity\.org")', 'Site built &amp; hosted by ')
-sub(r'>Manage this site</a>', '>How to edit this site</a>')
 
 path.write_text(html, encoding='utf-8')
 print('ok')
