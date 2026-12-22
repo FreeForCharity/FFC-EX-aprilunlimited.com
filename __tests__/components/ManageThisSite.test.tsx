@@ -27,7 +27,7 @@ describe('Manage this site', () => {
   it('renders the footer link from the build repository', () => {
     process.env.NEXT_PUBLIC_GITHUB_REPOSITORY = 'FreeForCharity/FFC-EX-example.org'
     render(<Footer />)
-    const link = screen.getByRole('link', { name: 'Manage this site' })
+    const link = screen.getByRole('link', { name: 'How to edit this site' })
     expect(link).toHaveAttribute(
       'href',
       'https://github.com/FreeForCharity/FFC-EX-example.org#manage-this-site'
@@ -37,6 +37,6 @@ describe('Manage this site', () => {
   it('renders no link when the repository is unknown', () => {
     delete process.env.NEXT_PUBLIC_GITHUB_REPOSITORY
     render(<Footer />)
-    expect(screen.queryByRole('link', { name: 'Manage this site' })).toBeNull()
+    expect(screen.queryByRole('link', { name: 'How to edit this site' })).toBeNull()
   })
 })

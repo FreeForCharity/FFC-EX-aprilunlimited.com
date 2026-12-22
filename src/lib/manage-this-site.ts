@@ -1,5 +1,5 @@
 /**
- * "Manage this site": the FFC footer link that tells a charity's team how to
+ * "How to edit this site": the FFC footer link that tells a charity's team how to
  * change their website.
  *
  * The link goes to the site's own GitHub repository, at the README section
@@ -14,7 +14,7 @@
  */
 
 export const MANAGE_THIS_SITE_ANCHOR = 'manage-this-site'
-export const MANAGE_THIS_SITE_TEXT = 'Manage this site'
+export const MANAGE_THIS_SITE_TEXT = 'How to edit this site'
 
 const OWNER_AND_REPO = /^[A-Za-z0-9-]{1,39}\/[A-Za-z0-9._-]{1,100}$/
 

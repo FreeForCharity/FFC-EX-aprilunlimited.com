@@ -54,3 +54,18 @@ test('RSS icon opens the feed', async ({ page, request }) => {
   expect(feed.ok()).toBe(true)
   expect(await feed.text()).toContain('<title>April Unlimited</title>')
 })
+
+for (const path of ['/', '/privacy-policy/']) {
+  test(`footer of ${path} links Free For Charity and how to edit the site`, async ({ page }) => {
+    await page.goto(path)
+    const footer = page.locator('#ffc-standard-footer')
+    await expect(footer.getByRole('link', { name: 'Free For Charity' })).toHaveAttribute(
+      'href',
+      /^https:\/\/freeforcharity\.org\/?$/
+    )
+    await expect(footer.getByRole('link', { name: 'How to edit this site' })).toHaveAttribute(
+      'href',
+      'https://github.com/FreeForCharity/FFC-EX-aprilunlimited.com#manage-this-site'
+    )
+  })
+}
